@@ -1,0 +1,10 @@
+# Unrelated JCODES project artifact (not used by the COB pipeline)
+references/jcode_payment_integrity.sqlite
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Databricks workspace internals
+.internal/
+.project/
