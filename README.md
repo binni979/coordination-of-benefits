@@ -74,5 +74,3 @@ No parameters are needed; every notebook is self-contained.
 ## Source data
 
 The synthetic database contains 1,020 members, 90 employers, 720 policies, 1,380 policy-member enrollment rows, 240 family relationship rows, 360 claims, 720 adjudication rows, and 360 expected COB outcomes. About 22% of actual claim adjudications are deliberately reversed, which is what the pipeline detects. Full details: `references/COB_Database_Documentation.pdf` and `references/cob_schema.sql`.
-
-> Note: `references/jcode_payment_integrity.sqlite` is an unrelated reference database and is **not** used by the COB pipeline.
