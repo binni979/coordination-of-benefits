@@ -28,12 +28,12 @@ Each rule notebook reads the shared multi-policy enrollment table and the source
 
 | # | Rule code | Meaning (from the database documentation) | Notebook |
 | --- | --- | --- | --- |
-| 1 | `DEPENDENT_NONDEPENDENT` | The member's own subscriber coverage is primary over coverage where they are enrolled as a dependent. | [rule_1](steps/rule_1) |
-| 2 | `CHILD_PARENTS_TOGETHER` | Child enrolled under both parents (parents together): the parent with the earlier birthday (month/day) is primary. | [rule_2](steps/rule_2) |
-| 3 | `CHILD_PARENTS_SEPARATED` | Parents separated/divorced: the custodial parent's plan is primary. | [rule_3](steps/rule_3) |
-| 4 | `ACTIVE_INACTIVE` | Active employee coverage is primary over retiree/inactive coverage (COBRA excluded). | [rule_4](steps/rule_4) |
-| 5 | `CONTINUATION_OF_BENEFITS` | Active group coverage is primary over continuation (COBRA) coverage. | [rule_5](steps/rule_5) |
-| 6 | `LONGER_SHORTER` | Tie-breaker: the policy with the earlier continuous coverage start date is primary. | [rule_6](steps/rule_6) |
+| 1 | `DEPENDENT_NONDEPENDENT` | The member's own subscriber coverage is primary over coverage where they are enrolled as a dependent. | [rule_1](steps/rule_1.ipynb) |
+| 2 | `CHILD_PARENTS_TOGETHER` | Child enrolled under both parents (parents together): the parent with the earlier birthday (month/day) is primary. | [rule_2](steps/rule_2.ipynb) |
+| 3 | `CHILD_PARENTS_SEPARATED` | Parents separated/divorced: the custodial parent's plan is primary. | [rule_3](steps/rule_3.ipynb) |
+| 4 | `ACTIVE_INACTIVE` | Active employee coverage is primary over retiree/inactive coverage (COBRA excluded). | [rule_4](steps/rule_4.ipynb) |
+| 5 | `CONTINUATION_OF_BENEFITS` | Active group coverage is primary over continuation (COBRA) coverage. | [rule_5](steps/rule_5.ipynb) |
+| 6 | `LONGER_SHORTER` | Tie-breaker: the policy with the earlier continuous coverage start date is primary. | [rule_6](steps/rule_6.ipynb) |
 
 Every rule notebook contains a full markdown explanation at the top: the rule definition, inputs/outputs, and a cell-by-cell walkthrough. The code has been cleaned for readability (consistent SQL formatting, descriptive view names, no dead cells) while keeping the logic of every rule exactly as implemented.
 
